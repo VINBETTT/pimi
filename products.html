@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | PIMI PRO INC.</title>
+    <meta name="description"
+        content="Explore PIMI PRO INC.'s curated selection of Chinese products including premium foods, Traditional Chinese Medicine, and creative toys for the US market.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .product-section {
+            padding: 4rem 0;
+            border-bottom: 1px solid var(--accent);
+        }
+
+        .product-content {
+            display: flex;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .product-content:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .product-image {
+            flex: 1;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .product-text {
+            flex: 1;
+        }
+
+        .product-text h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .product-list {
+            margin: 1.5rem 0;
+        }
+
+        .product-list li {
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .product-list li i {
+            color: var(--secondary);
+        }
+
+        .disclaimer-box {
+            background: #fff9e6;
+            border-left: 4px solid #facc15;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            font-size: 0.9rem;
+            color: #854d0e;
+        }
+
+        @media (max-width: 768px) {
+            .product-content {
+                flex-direction: column !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <h1 style="color: var(--primary); font-size: 1.5rem; font-weight: 700;">PIMI PRO <span
+                            style="color: var(--secondary);">INC.</span></h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="index.html#hubs">Regional Hubs</a></li>
+                    <li><a href="#quote" class="btn-quote">Request a Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section" style="background: var(--primary); color: var(--white); text-align: center;">
+        <div class="container">
+            <h1>Our Product Portfolio</h1>
+            <p>Quality sourcing and rigorous quality control for the US market.</p>
+        </div>
+    </section>
+
+    <div id="foods" class="product-section">
+        <div class="container">
+            <div class="product-content">
+                <div class="product-image">
+                    <img src="assets/foods.png" alt="Foods">
+                </div>
+                <div class="product-text">
+                    <h2>Premium Foods & Tea</h2>
+                    <p>We source only the best traditional and modern Chinese foods, ensuring balance between authentic
+                        flavors and modern health standards.</p>
+                    <ul class="product-list">
+                        <li><i class="fas fa-check-circle"></i> <strong>Snacks:</strong> Traditional rice crackers,
+                            dried fruits, and modern energy snacks.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Healthy Foods:</strong> Goji berries, dried
+                            mushrooms, and plant-based proteins.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Pet Foods:</strong> High-quality, safe treats
+                            for your animal companions.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Fine Tea:</strong> Award-winning Pu-erh, Oolong,
+                            and Green teas.</li>
+                    </ul>
+                    <a href="#quote" class="btn-quote">Inquire About Foods</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="tcm" class="product-section" style="background: var(--gray-50);">
+        <div class="container">
+            <div class="product-content">
+                <div class="product-image">
+                    <img src="assets/tcm.png" alt="TCM">
+                </div>
+                <div class="product-text">
+                    <h2>Traditional Chinese Medicine</h2>
+                    <p>Ancient botanical wisdom brought to the modern US market with complete batch traceability and
+                        rigorous heavy-metal testing.</p>
+                    <ul class="product-list">
+                        <li><i class="fas fa-check-circle"></i> Bulk medicinal herbs and roots.</li>
+                        <li><i class="fas fa-check-circle"></i> Standardized botanical extracts.</li>
+                        <li><i class="fas fa-check-circle"></i> TCM-based wellness products.</li>
+                    </ul>
+                    <div class="disclaimer-box">
+                        <p><strong>Legal Disclaimer:</strong> These statements have not been evaluated by the Food and
+                            Drug Administration. These products are not intended to diagnose, treat, cure, or prevent
+                            any disease. All traditional drug-related content is for educational and informational
+                            purposes only. Consult with a qualified healthcare provider before use.</p>
+                    </div>
+                    <a href="#quote" class="btn-quote" style="margin-top: 1.5rem; display: inline-block;">Inquire About
+                        TCM</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="toys" class="product-section">
+        <div class="container">
+            <div class="product-content">
+                <div class="product-image">
+                    <img src="assets/toys.png" alt="Toys">
+                </div>
+                <div class="product-text">
+                    <h2>Creative Toys</h2>
+                    <p>Sourcing innovative, designer-led toys and collectibles that appeal to modern teens and adult
+                        hobbyists.</p>
+                    <ul class="product-list">
+                        <li><i class="fas fa-check-circle"></i> <strong>Mechanical Puzzles:</strong> Intricate 3D wooden
+                            and metal models.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Designer Figures:</strong> Limited edition art
+                            pieces and collectibles.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Building Sets:</strong> Advanced architecture
+                            and mechanical sets.</li>
+                    </ul>
+                    <a href="#quote" class="btn-quote">Inquire About Toys</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="quote" class="section quote-section">
+        <div class="container">
+            <div class="quote-container">
+                <div class="section-title">
+                    <h2>Request a Quote</h2>
+                    <p>Get a competitive quote for your bulk sourcing needs.</p>
+                </div>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Business Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="product">Product Category</label>
+                        <select id="product" name="product">
+                            <option value="foods">Foods & Tea</option>
+                            <option value="tcm">Traditional Chinese Medicine</option>
+                            <option value="toys">Creative Toys</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Request</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <h4>PIMI PRO INC.</h4>
+                    <p>Your trusted partner in international trade and logistics.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="services.html">Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <p style="font-size: 0.8rem; opacity: 0.7;">FDA Disclaimer included for TCM products.</p>
+                </div>
+            </div>
+            <div class="disclaimer">
+                <p>&copy; 2026 PIMI PRO INC. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

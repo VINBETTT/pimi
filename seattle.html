@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seattle Hub | PIMI PRO INC.</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .hub-hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1502175353174-a7a70e73b362?auto=format&fit=crop&w=1600&q=80') center/cover;
+            padding: 8rem 0;
+            color: white;
+            text-align: center;
+        }
+
+        .info-card {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-lg);
+            margin-top: -4rem;
+            position: relative;
+            z-index: 10;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <h1 style="color: var(--primary); font-size: 1.5rem; font-weight: 700;">PIMI PRO <span
+                            style="color: var(--secondary);">INC.</span></h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../products.html">Products</a></li>
+                    <li><a href="../services.html">Services</a></li>
+                    <li><a href="#quote" class="btn-quote">Request a Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hub-hero">
+        <div class="container">
+            <h1>Seattle Logistics Hub</h1>
+            <p>Your Pacific Northwest Gateway to China</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="info-card">
+            <h2>Serving the Pacific Northwest & beyond</h2>
+            <p>Our Seattle operations leverage the Port of Seattle and Tacoma to provide the fastest ocean transit times
+                from Northern China. We specialize in cross-border logistics and regional distribution.</p>
+
+            <div class="services-grid" style="margin-top: 3rem;">
+                <div class="service-card">
+                    <i class="fas fa-anchor"></i>
+                    <h3>North Pacific Route</h3>
+                    <p>Optimized routes reducing ocean transit time by 2-3 days.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-box-open"></i>
+                    <h3>TCM Inspection</h3>
+                    <p>Specialized clean-room facility for TCM product inspection.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-truck-moving"></i>
+                    <h3>Inland Rail</h3>
+                    <p>Direct rail connections to Chicago and the Midwest.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="quote" class="section quote-section">
+        <div class="container">
+            <div class="quote-container">
+                <div class="section-title">
+                    <h2>Discuss Seattle Logistics</h2>
+                    <p>Connect with our PNW distribution team.</p>
+                </div>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Distribution Needs</label>
+                        <textarea id="message" name="message" rows="5" required
+                            placeholder="Tell us about your volume and destination in the PNW/Midwest."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn" id="submit-quote">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container" style="text-align: center;">
+            <p>&copy; 2026 PIMI PRO INC. - Seattle Operations</p>
+        </div>
+    </footer>
+</body>
+
+</html>

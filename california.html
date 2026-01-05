@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>California Hub | PIMI PRO INC.</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .hub-hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1466691623918-792fae14818c?auto=format&fit=crop&w=1600&q=80') center/cover;
+            padding: 8rem 0;
+            color: white;
+            text-align: center;
+        }
+
+        .info-card {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-lg);
+            margin-top: -4rem;
+            position: relative;
+            z-index: 10;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <h1 style="color: var(--primary); font-size: 1.5rem; font-weight: 700;">PIMI PRO <span
+                            style="color: var(--secondary);">INC.</span></h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../products.html">Products</a></li>
+                    <li><a href="../services.html">Services</a></li>
+                    <li><a href="#quote" class="btn-quote">Request a Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hub-hero">
+        <div class="container">
+            <h1>California Logistics Hub</h1>
+            <p>The High-Volume Hub for Trans-Pacific Sourcing</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="info-card">
+            <h2>Serving the West Coast & Southwest</h2>
+            <p>Our California hub at the Port of Los Angeles/Long Beach handles the world's most significant trade lane.
+                We offer massive warehousing capacity and rapid customs clearance for all product categories.</p>
+
+            <div class="services-grid" style="margin-top: 3rem;">
+                <div class="service-card">
+                    <i class="fas fa-containers"></i>
+                    <h3>High-Volume Ops</h3>
+                    <p>Capable of handling 500+ TEUs monthly for large accounts.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-robot"></i>
+                    <h3>Toy Fulfillment</h3>
+                    <p>Automated fulfillment for creative toys and collectibles.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-sun"></i>
+                    <h3>SW Distribution</h3>
+                    <p>Optimized logistics for CA, AZ, NV, and TX.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="quote" class="section quote-section">
+        <div class="container">
+            <div class="quote-container">
+                <div class="section-title">
+                    <h2>Discuss California Logistics</h2>
+                    <p>Connect with our West Coast distribution team.</p>
+                </div>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Distribution Needs</label>
+                        <textarea id="message" name="message" rows="5" required
+                            placeholder="Tell us about your volume and destination in the SW region."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn" id="submit-quote">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container" style="text-align: center;">
+            <p>&copy; 2026 PIMI PRO INC. - California Operations</p>
+        </div>
+    </footer>
+</body>
+
+</html>

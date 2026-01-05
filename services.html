@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | PIMI PRO INC.</title>
+    <meta name="description"
+        content="PIMI PRO INC. provides end-to-end sourcing, customs clearance, and last-mile delivery services for international trade.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .service-detail {
+            padding: 6rem 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .service-detail:nth-child(even) {
+            direction: rtl;
+        }
+
+        .service-detail:nth-child(even) .detail-text {
+            direction: ltr;
+        }
+
+        .detail-text h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .detail-icon {
+            font-size: 5rem;
+            color: var(--secondary);
+            text-align: center;
+        }
+
+        .steps {
+            list-style: none;
+            margin-top: 2rem;
+        }
+
+        .steps li {
+            margin-bottom: 1.5rem;
+            display: flex;
+            gap: 1rem;
+        }
+
+        .step-num {
+            background: var(--secondary);
+            color: var(--white);
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-weight: 700;
+        }
+
+        @media (max-width: 768px) {
+            .service-detail {
+                grid-template-columns: 1fr;
+                padding: 3rem 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <h1 style="color: var(--primary); font-size: 1.5rem; font-weight: 700;">PIMI PRO <span
+                            style="color: var(--secondary);">INC.</span></h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="index.html#hubs">Regional Hubs</a></li>
+                    <li><a href="#quote" class="btn-quote">Request a Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section" style="background: var(--gray-800); color: var(--white); text-align: center;">
+        <div class="container">
+            <h1>End-to-End Logistics Capabilities</h1>
+            <p>From factory floor to your warehouse, we handle the complexity of global trade.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="service-detail">
+            <div class="detail-icon">
+                <i class="fas fa-search-location"></i>
+            </div>
+            <div class="detail-text">
+                <h2>1. Professional Sourcing</h2>
+                <p>We don't just find suppliers; we find partners. Our team in China performs rigorous factory audits
+                    and quality inspections to ensure your products meet US standards.</p>
+                <ul class="steps">
+                    <li><span class="step-num">1</span> Vetting of manufacturing capabilities and legal compliance.</li>
+                    <li><span class="step-num">2</span> Sample procurement and independent laboratory testing.</li>
+                    <li><span class="step-num">3</span> On-site production monitoring and pre-shipment inspections.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="service-detail">
+            <div class="detail-icon">
+                <i class="fas fa-file-shield"></i>
+            </div>
+            <div class="detail-text">
+                <h2>2. Customs Clearance</h2>
+                <p>Navigating US Customs and Border Protection (CBP) can be daunting. PIMI PRO INC. leverages deep
+                    expertise to ensure your cargo moves through ports without delay.</p>
+                <ul class="steps">
+                    <li><span class="step-num">1</span> Accurate HTS (Harmonized Tariff Schedule) classification.</li>
+                    <li><span class="step-num">2</span> Management of FDA, EPA, and other partner government agency
+                        filings.</li>
+                    <li><span class="step-num">3</span> Duty management and automated clearing house payments.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="service-detail">
+            <div class="detail-icon">
+                <i class="fas fa-warehouse"></i>
+            </div>
+            <div class="detail-text">
+                <h2>3. Last-Mile Delivery</h2>
+                <p>Our work isn't done until the shipment is in your hands. We coordinate local drayage and trucking
+                    from our hubs in New York, Seattle, and California.</p>
+                <ul class="steps">
+                    <li><span class="step-num">1</span> Deconsolidating shipments at our regional hubs.</li>
+                    <li><span class="step-num">2</span> Real-time tracking of ground transport.</li>
+                    <li><span class="step-num">3</span> White-glove delivery options for specialized product lines.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <section id="quote" class="section quote-section">
+        <div class="container">
+            <div class="quote-container">
+                <div class="section-title">
+                    <h2>Ready to scale your imports?</h2>
+                    <p>Contact our logistics experts for a comprehensive service quote.</p>
+                </div>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Primary Service Needed</label>
+                        <select id="service" name="service">
+                            <option value="sourcing">Sourcing</option>
+                            <option value="customs">Customs Clearance</option>
+                            <option value="delivery">Full Logistics (End-to-End)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn" id="submit-quote">Submit Quote Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <h4>PIMI PRO INC.</h4>
+                    <p>International Trade & Logistics Excellence.</p>
+                </div>
+                <!-- ... links ... -->
+            </div>
+            <div class="disclaimer">
+                <p>&copy; 2026 PIMI PRO INC. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

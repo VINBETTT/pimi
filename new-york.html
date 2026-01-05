@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New York Hub | PIMI PRO INC.</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .hub-hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=1600&q=80') center/cover;
+            padding: 8rem 0;
+            color: white;
+            text-align: center;
+        }
+
+        .info-card {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-lg);
+            margin-top: -4rem;
+            position: relative;
+            z-index: 10;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <h1 style="color: var(--primary); font-size: 1.5rem; font-weight: 700;">PIMI PRO <span
+                            style="color: var(--secondary);">INC.</span></h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../products.html">Products</a></li>
+                    <li><a href="../services.html">Services</a></li>
+                    <li><a href="#quote" class="btn-quote">Request a Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hub-hero">
+        <div class="container">
+            <h1>New York Logistics Hub</h1>
+            <p>Our East Coast Gateway for International Trade</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="info-card">
+            <h2>Serving the Tri-State & Mid-Atlantic</h2>
+            <p>Our New York operations are strategically positioned near the Port of New York and New Jersey, the
+                busiest container port on the East Coast. This allows us to offer unmatched "Last-Mile" efficiency for
+                your imported goods.</p>
+
+            <div class="services-grid" style="margin-top: 3rem;">
+                <div class="service-card">
+                    <i class="fas fa-ship"></i>
+                    <h3>Port Proximity</h3>
+                    <p>Rapid drayage from Port Newark/Elizabeth terminals.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-warehouse"></i>
+                    <h3>Cold Storage</h3>
+                    <p>Specialized handling for premium tea and food items.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Fast Distribution</h3>
+                    <p>Same-day dispatch to NYC, NJ, CT, and PA.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="quote" class="section quote-section">
+        <div class="container">
+            <div class="quote-container">
+                <div class="section-title">
+                    <h2>Discuss New York Logistics</h2>
+                    <p>Connect with our East Coast distribution team.</p>
+                </div>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Distribution Needs</label>
+                        <textarea id="message" name="message" rows="5" required
+                            placeholder="Tell us about your volume and destination in the NE region."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn" id="submit-quote">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container" style="text-align: center;">
+            <p>&copy; 2026 PIMI PRO INC. - New York Operations</p>
+        </div>
+    </footer>
+</body>
+
+</html>
